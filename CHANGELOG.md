@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-05)
+## Unreleased (2026-12-12)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`0a4deb4`](https://github.com/stdlib-js/stdlib/commit/0a4deb436e9d9de46b5ee5b4ef49c275f420abd7) - **refactor:** use `constants/float32/nan` in `math/base/special/sincf` [(#17405)](https://github.com/stdlib-js/stdlib/pull/17405) _(by Kartik)_
 -   [`a0992ac`](https://github.com/stdlib-js/stdlib/commit/a0992ac9c74a6e8d90f9d80a1bf837852c45f827) - **docs:** drop erroneous \"(in radians)\" qualifier from `math/base/special/sincf` [(#12469)](https://github.com/stdlib-js/stdlib/pull/12469) _(by Philipp Burckhardt)_
 -   [`39c4de7`](https://github.com/stdlib-js/stdlib/commit/39c4de75a25292c00909cda17a7cb055113e608e) - **bench:** refactor to use string interpolation in `math/base/special` [(#11390)](https://github.com/stdlib-js/stdlib/pull/11390) _(by Karan Anand)_
 
@@ -25,9 +26,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Kartik
 -   Philipp Burckhardt
 
 </section>
